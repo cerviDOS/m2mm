@@ -1,3 +1,3 @@
-idf_component_register(SRCS "pager_main.c"
-                       PRIV_REQUIRES spi_flash esp_wifi nvs_flash
-                       INCLUDE_DIRS "")
+idf_component_register(SRCS "pager_main.c" "conncomm.c"
+                       PRIV_REQUIRES spi_flash nvs_flash esp_wifi
+                       INCLUDE_DIRS "include")

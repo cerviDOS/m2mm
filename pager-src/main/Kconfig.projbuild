@@ -11,3 +11,11 @@ menu "Wi-Fi Credentials"
         default "UNKNOWN"
 
 endmenu
+
+menu "MQTT Configuration"
+
+    config MQTT_BROKER_URI
+        string "Broker URI"
+        default "0.0.0.0"
+
+endmenu
